@@ -24,6 +24,6 @@ Projektia varten luodaan hakemistorakenne:
 * `public`-hakemisto projektin (repositorion) juurihakemistoon
     * `public`-hakemiston alle hakemistot: `css`, `javascript`, `images` ja `icons`
 * `views`-hakemisto projektin juurihakemistoon
-    * `views`-hakemiston alle layouts-hakemisto
+    * `views`-hakemiston alle `layouts`-hakemisto
 
-Jos käytetään kirjastojen oletusmäärityksiä, luodaan layouts-hakemistoon tiedosto `main.handlebars`, johon tallennetaan sivujen yhteiset ominaisuudet (head). Views-hakemistoon luodaan varsinaiset sivut, joiden tiedostotyypiksi annetaan `.handlebars`.
+Jos käytetään kirjastojen oletusmäärityksiä, luodaan `layouts`-hakemistoon tiedosto `main.handlebars`, johon tallennetaan sivujen yhteiset ominaisuudet (head). `Views`-hakemistoon luodaan varsinaiset sivut, joiden tiedostotyypiksi annetaan `.handlebars`.
